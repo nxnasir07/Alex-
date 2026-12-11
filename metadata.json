@@ -1,0 +1,6 @@
+{
+  "name": "Alex",
+  "description": "Personal AI assistant named Alex that understands English and Roman Urdu/Hinglish voice and text commands to chat, open apps like Instagram and WhatsApp, compose messages, set alarms, and handle daily tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

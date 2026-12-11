@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Alex</string>
+    <string name="alex_subtitle">AI Personal Assistant</string>
+    <string name="nav_assistant">Alex</string>
+    <string name="nav_actions">Actions</string>
+    <string name="nav_settings">Control</string>
+    <string name="input_placeholder">Ask Alex anything or give a task…</string>
+    <string name="accessibility_service_label">Alex Hands-Free Assistant</string>
+    <string name="accessibility_service_description">Allows Alex to open messaging screens, search for the requested contact, and pre-fill your message inside apps like Instagram and WhatsApp when you trigger a command.</string>
+    <string name="voice_permission_rationale">Microphone access lets you speak commands to Alex in English, Urdu, or Hinglish.</string>
+    <string name="contacts_permission_rationale">Contacts access lets Alex look up phone numbers when you ask to message or call someone by name.</string>
+    <string name="cd_alex_orb">Alex AI holographic core</string>
+    <string name="cd_send_command">Send command to Alex</string>
+    <string name="cd_voice_mic">Speak to Alex</string>
+    <string name="cd_stop_listening">Stop listening</string>
+    <string name="cd_clear_chat">Clear conversation</string>
+    <string name="cd_speak_reply">Read reply aloud</string>
+    <string name="cd_copy_text">Copy message</string>
+    <string name="cd_run_action">Run action</string>
+</resources>
